@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1410" viewBox="0 0 1080 1410">
+<rect width="1080" height="1410" fill="#F5F7F4"/>
+<rect x="56" y="50" width="158" height="50" rx="12" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="79" y="54" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">实战 03</text>
+<text x="56" y="125" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" fill="#183B36">测试通过，依据从哪里来</text>
+<text x="56" y="212" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">用独立预期核对业务、状态和画面</text>
+<polyline points="56,1333 1024,1333" fill="none" stroke="#CEDCD4" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="1351" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="400" fill="#5D726A">日常 Agent 使用总结  /  流程与案例示意</text>
+<rect x="56" y="290" width="968" height="132" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="313" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">01  独立预期：金额应为 129 元</text>
+<text x="86" y="373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">来源：需求规则 + 固定测试数据</text>
+<polyline points="540,427 540,465" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,465 531.1143171081787,450.5070831249884 548.8856828918211,450.5070831249884" fill="#227461"/>
+<rect x="56" y="475" width="968" height="132" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="498" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">02  执行操作：进入页面并触发业务</text>
+<text x="86" y="558" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">记录前置状态、输入和操作过程</text>
+<polyline points="540,612 540,650" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,650 531.1143171081787,635.5070831249884 548.8856828918211,635.5070831249884" fill="#227461"/>
+<rect x="56" y="660" width="968" height="280" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="688" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">03  同一场景下采集实际结果</text>
+<text x="86" y="757" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">业务记录：保存的金额 / 状态</text>
+<text x="86" y="816" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">界面状态：当前展示的数据 / 控件</text>
+<text x="86" y="875" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#A64E3D">实际截图：页面上显示 139 元</text>
+<polyline points="540,945 540,985" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,985 531.1143171081787,970.5070831249884 548.8856828918211,970.5070831249884" fill="#227461"/>
+<rect x="56" y="995" width="968" height="132" rx="20" fill="#FFF1DC" stroke="none" stroke-width="2"/>
+<text x="86" y="1018" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">04  独立核对：129 ≠ 139，判失败</text>
+<text x="86" y="1078" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">页面上的错误值不能反过来当预期</text>
+<rect x="56" y="1170" width="968" height="105" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="1205" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="700" fill="#183B36">版本不一致 / 未执行 → 暂不判通过</text>
+</svg>

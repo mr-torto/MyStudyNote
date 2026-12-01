@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1360" viewBox="0 0 1080 1360">
+<rect width="1080" height="1360" fill="#FAF9F5"/>
+<rect x="64" y="49" width="87" height="53" rx="13" fill="#11765E" stroke="none" stroke-width="2"/>
+<text x="85.25" y="59" dominant-baseline="text-before-edge" font-family="Work Sans,Arial,sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">04</text>
+<text x="175.00" y="59" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#52655F">性能劣化分析</text>
+<text x="64.00" y="140" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="59" font-weight="700" fill="#172F2C">性能变差，先圈出慢在哪里</text>
+<text x="64.00" y="223" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#52655F">先对齐条件，再追查执行与等待</text>
+<polyline points="64,283 1016,283" fill="none" stroke="#D4DDD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="325" width="952" height="85" rx="15" fill="#E9EFF6" stroke="none" stroke-width="2"/>
+<text x="246.50" y="347" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="41" font-weight="400" fill="#172F2C">同设备 · 同场景 · 同统计口径</text>
+<text x="64.00" y="449" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="33" font-weight="400" fill="#52655F">轨迹示意，非实测数据</text>
+<polyline points="227,500 1002,500" fill="none" stroke="#82968B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1002,500 986.6545586029289,509.40837012075184 986.6545586029289,490.59162987924816" fill="#82968B"/>
+<text x="934.00" y="439" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#52655F">时间</text>
+<text x="64.00" y="537" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="#172F2C">基线</text>
+<text x="64.00" y="695" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="#172F2C">待测</text>
+<rect x="226" y="520" width="205" height="88" rx="10" fill="#356494" stroke="none" stroke-width="2"/>
+<text x="285.50" y="544" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#FFFFFF">执行</text>
+<rect x="439" y="520" width="151" height="88" rx="10" fill="#985417" stroke="none" stroke-width="2"/>
+<text x="471.50" y="544" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#FFFFFF">等待</text>
+<rect x="598" y="520" width="192" height="88" rx="10" fill="#11765E" stroke="none" stroke-width="2"/>
+<text x="651.00" y="544" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#FFFFFF">后续</text>
+<rect x="424" y="661" width="398" height="120" rx="16" fill="#FAEEDB" stroke="#985417" stroke-width="3"/>
+<rect x="226" y="677" width="205" height="88" rx="10" fill="#356494" stroke="none" stroke-width="2"/>
+<text x="285.50" y="701" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#FFFFFF">执行</text>
+<rect x="439" y="677" width="367" height="88" rx="10" fill="#985417" stroke="none" stroke-width="2"/>
+<text x="579.50" y="701" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#FFFFFF">等待</text>
+<rect x="814" y="677" width="192" height="88" rx="10" fill="#11765E" stroke="none" stroke-width="2"/>
+<text x="867.00" y="701" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#FFFFFF">后续</text>
+<polyline points="439,800 439,820 806,820 806,800" fill="none" stroke="#985417" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512.00" y="842" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="44" font-weight="700" fill="#985417">等待段变长</text>
+<polyline points="622,904 622,940" fill="none" stroke="#11765E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="622,940 612.5916298792481,924.6545586029289 631.4083701207519,924.6545586029289" fill="#11765E"/>
+<rect x="64" y="957" width="952" height="279" rx="22" fill="#172F2C" stroke="none" stroke-width="2"/>
+<text x="100.00" y="990" dominant-baseline="text-before-edge" font-family="Work Sans,Arial,sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">Perfetto-Skills</text>
+<text x="100.00" y="1066" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="400" fill="#E1EBE4">查询进程 / 线程 / 时间窗口</text>
+<rect x="100" y="1149" width="248" height="63" rx="11" fill="#284943" stroke="none" stroke-width="2"/>
+<text x="150.00" y="1165" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#FFFFFF">查询证据</text>
+<rect x="400" y="1149" width="248" height="63" rx="11" fill="#284943" stroke="none" stroke-width="2"/>
+<text x="450.00" y="1165" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#FFFFFF">原因假设</text>
+<rect x="700" y="1149" width="248" height="63" rx="11" fill="#284943" stroke="none" stroke-width="2"/>
+<text x="750.00" y="1165" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#FFFFFF">继续验证</text>
+<text x="64.00" y="1295" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="400" fill="#52655F">沿着等待关系追查，再用相同条件复测。</text>
+</svg>

@@ -1,0 +1,3 @@
+.DS_Store
+# 超过 GitHub 单文件 100MB 限制（112MB），避免 git push 被拒绝
+trace分析-com.tcl.cyberui-20260926/trace.sanitized.pftrace

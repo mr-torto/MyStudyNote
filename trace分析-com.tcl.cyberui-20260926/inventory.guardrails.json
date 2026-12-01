@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "issues": [
+        {
+          "line": 1,
+          "message": "Review raw dur arithmetic for dur = -1 and use an effective duration when the source can contain open intervals.",
+          "rule_id": "safe-duration-boundary",
+          "severity": "advisory",
+          "snippet": "SELECT 'thread' AS section, p.upid,p.pid,p.name AS process_name,t.utid,t.tid,t.name AS name,COUNT(s.id) AS count,MIN(s.ts) AS min_ts,MAX(s.ts) AS max_ts,MAX(..."
+        },
+        {
+          "line": 6,
+          "message": "Review raw dur arithmetic for dur = -1 and use an effective duration when the source can contain open intervals.",
+          "rule_id": "safe-duration-boundary",
+          "severity": "advisory",
+          "snippet": "SELECT 'time_bucket',NULL,NULL,NULL,NULL,NULL,CAST(CAST(ts/10000000000 AS INT)*10 AS TEXT),COUNT(*),MIN(ts),MAX(ts),MAX(CASE WHEN dur>=0 AND dur<60000000000 ..."
+        }
+      ],
+      "path": "/Users/yiyanggui/Documents/\u6587\u7a3f - \u4f0a\u626c\u8d35\u7684MacBook Pro/\u6587\u7ae0/trace\u5206\u6790-com.tcl.cyberui-20260926/inventory.sql"
+    }
+  ],
+  "summary": {
+    "advisories": 2,
+    "errors": 0,
+    "files": 1
+  }
+}

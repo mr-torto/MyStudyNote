@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GUI Validation Lab · 状态与证据验证</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><span class="mark">G</span><div>GUI Validation Lab<small>业务事实 → 页面状态 → 渲染证据</small></div></div><span class="mode">本地演示 · 无真实 Android / LLM</span></header>
+<main>
+<section class="intro"><div><span class="eyebrow">ANDROID QUALITY / PROOF OF CONCEPT</span><h1>界面看起来对，<br>业务状态也对吗？</h1><p>构造业务场景、注入展示缺陷，让独立验证器用证据作出判断。</p></div><aside><strong>先试一遍</strong><p>点击「缺陷演示」，观察业务金额与界面金额不一致；再点击「清除缺陷并复验」。</p><button id="demo" class="secondary">缺陷演示 ↗</button></aside></section>
+<div class="workspace">
+<section class="panel controls"><div class="section-head"><span class="step">01</span><h2>准备场景</h2></div>
+<label for="scenario">业务状态</label><select id="scenario"><option value="failed">支付失败</option><option value="paid">支付成功</option><option value="loading">加载中</option><option value="empty">空数据</option><option value="error">网络异常</option><option value="long">长文案边界</option></select>
+<p class="hint">固定测试订单 · ¥129.00 · 浅色主题</p><h3>注入缺陷</h3>
+<label class="check"><input type="checkbox" value="missing_button"><span>隐藏重试按钮<small>渲染层缺陷</small></span></label>
+<label class="check"><input type="checkbox" value="wrong_amount"><span>金额增加 ¥10<small>数据绑定缺陷</small></span></label>
+<label class="check"><input type="checkbox" value="wrong_state"><span>展示错误业务状态<small>状态映射缺陷</small></span></label>
+<label class="check"><input type="checkbox" value="clip_text"><span>说明文案仅显示一行<small>文本截断缺陷</small></span></label>
+<label class="check"><input type="checkbox" value="stale_capture"><span>采集到旧版本证据<small>截图与状态不一致</small></span></label>
+<button id="run" class="primary">运行验证 →</button><button id="repair" class="secondary">清除缺陷并复验</button>
+<p class="hint">此操作修复模拟输入，不会修改项目源代码。</p></section>
+<section class="panel evidence"><div class="section-head"><span class="step">02</span><h2>渲染证据</h2><span id="capture-id" class="hint"></span></div>
+<div class="screens"><figure><figcaption>规则生成的参考画面</figcaption><img id="reference" alt="参考订单页面"><span class="hint">非设计师审核基准</span></figure><figure><figcaption>本次实际渲染</figcaption><img id="actual" alt="本次订单页面渲染"><span id="visual-status" class="hint"></span></figure></div>
+<div class="evidence-note">SVG 是本演示的真实渲染产物；验证其字段与固定布局规则，不模拟像素 Diff 或模型看图。</div></section>
+<section class="panel result"><div class="section-head"><span class="step">03</span><h2>独立复核</h2></div><div id="verdict" role="status" aria-live="polite" class="verdict pending">等待验证</div><p id="summary" class="hint">运行后查看证据链。</p><div id="checks"></div><button id="export" class="secondary" disabled>导出证据包 JSON ↓</button></section>
+</div>
+<section class="panel bottom"><div class="section-head"><h2>证据与执行轨迹</h2><span id="run-id" class="hint"></span></div><div class="tabs" role="tablist" aria-label="证据类型"><button role="tab" aria-selected="true" data-tab="trace">工具调用轨迹</button><button role="tab" aria-selected="false" data-tab="business">业务事实</button><button role="tab" aria-selected="false" data-tab="uiState">页面 UiState</button><button role="tab" aria-selected="false" data-tab="capture">采集元数据</button></div><div id="trace"></div><pre id="data" hidden></pre></section>
+<footer>规则来自测试场景，业务事实与页面状态分别保存。缺少一致证据时返回 INCONCLUSIVE，不强行判定通过。</footer>
+</main><script src="/app.js"></script></body></html>

@@ -1,0 +1,56 @@
+{
+  "width": 390,
+  "scrollWidth": 390,
+  "sections": 6,
+  "headings": [
+    "一、项目需求开发：已经可以把完整需求交给 Agent 做",
+    "二、合并分支：把冲突点、影响面和对应开发一起理出来",
+    "三、自动化测试：先读懂项目，再写出能发现问题的用例",
+    "四、性能分析：让跑数、对比和追查劣化连续完成",
+    "五、问题单自动闭环：把分析、修复、验证和释放串起来",
+    "六、Skill 和工具，需要在实际任务里慢慢打磨"
+  ],
+  "images": [
+    {
+      "alt": "Agent 从理解需求、梳理项目到实现、测试与交付的完整开发流程",
+      "complete": true,
+      "width": 1080,
+      "height": 1260,
+      "displayWidth": 346
+    },
+    {
+      "alt": "显式文本冲突和无文本冲突的语义风险示意",
+      "complete": true,
+      "width": 1080,
+      "height": 1290,
+      "displayWidth": 346
+    },
+    {
+      "alt": "独立预期129元与实际页面139元的对照，验证结果应为失败",
+      "complete": true,
+      "width": 1080,
+      "height": 1150,
+      "displayWidth": 346
+    },
+    {
+      "alt": "基线与待测性能轨迹对照，圈出变长的等待段，再用Perfetto-Skills查询与验证",
+      "complete": true,
+      "width": 1080,
+      "height": 1360,
+      "displayWidth": 346
+    },
+    {
+      "alt": "问题单从分析、修复到验证、释放的闭环",
+      "complete": true,
+      "width": 1080,
+      "height": 1500,
+      "displayWidth": 346
+    }
+  ],
+  "lastParagraph": "接下来还会继续把经常重复的流程接进去，也会继续修正已经在用的 Skill 和工具。把这一次遇到的问题留下来，下一次再跑，看看能否处理得更好。",
+  "wide": {
+    "width": 1000,
+    "scrollWidth": 1000,
+    "articleWidth": 700
+  }
+}

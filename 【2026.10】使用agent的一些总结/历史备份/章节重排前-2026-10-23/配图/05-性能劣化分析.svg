@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1530" viewBox="0 0 1080 1530">
+<rect width="1080" height="1530" fill="#F5F7F4"/>
+<rect x="56" y="50" width="158" height="50" rx="12" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="79" y="54" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">实战 05</text>
+<text x="56" y="125" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" fill="#183B36">性能变差，沿着证据缩小范围</text>
+<text x="56" y="212" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">采集 trace → Perfetto-Skills 分析 → 验证</text>
+<polyline points="56,1453 1024,1453" fill="none" stroke="#CEDCD4" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="1471" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="400" fill="#5D726A">日常 Agent 使用总结  /  流程与案例示意</text>
+<rect x="56" y="290" width="968" height="132" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="313" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">01  对齐基线与待测条件</text>
+<text x="86" y="373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">版本、设备、场景、温度、后台负载</text>
+<polyline points="540,427 540,460" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,460 531.1143171081787,445.5070831249884 548.8856828918211,445.5070831249884" fill="#227461"/>
+<rect x="56" y="470" width="968" height="132" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="493" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">02  跑数并保存每轮原始结果</text>
+<text x="86" y="553" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">定位变差的指标，检查波动与可比性</text>
+<polyline points="540,607 540,642" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,642 531.1143171081787,627.5070831249884 548.8856828918211,627.5070831249884" fill="#227461"/>
+<rect x="56" y="650" width="968" height="300" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="678" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">03  用 Perfetto-Skills 分析 trace</text>
+<text x="86" y="754" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">检查可用数据，锁定进程与时间窗口</text>
+<text x="86" y="819" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">本地 trace_processor_shell 执行查询</text>
+<text x="86" y="884" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">定位阶段、线程状态，保留查询证据</text>
+<polyline points="540,957 540,990" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,990 531.1143171081787,975.5070831249884 548.8856828918211,975.5070831249884" fill="#227461"/>
+<rect x="56" y="1000" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="1023" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">04  关联调度、调用路径与代码变化</text>
+<text x="86" y="1083" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">事实 → 原因假设 → 针对性验证</text>
+<polyline points="540,1137 540,1170" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,1170 531.1143171081787,1155.5070831249884 548.8856828918211,1155.5070831249884" fill="#227461"/>
+<rect x="56" y="1180" width="968" height="132" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="1203" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">05  修改后按相同条件复测</text>
+<text x="86" y="1263" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">原劣化阶段、整体指标、受影响场景</text>
+<text x="86" y="1350" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#A64E3D">等待时间变长，还需继续追查等待来源。</text>
+</svg>

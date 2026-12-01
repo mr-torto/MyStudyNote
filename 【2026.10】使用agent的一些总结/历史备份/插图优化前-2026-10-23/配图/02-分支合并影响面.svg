@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1430" viewBox="0 0 1080 1430">
+<rect width="1080" height="1430" fill="#F5F7F4"/>
+<rect x="56" y="50" width="158" height="50" rx="12" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="79" y="54" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">实战 02</text>
+<text x="56" y="125" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" fill="#183B36">合并成功后，还要查影响面</text>
+<text x="56" y="212" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">无文本冲突的改动，也可能组合出错误</text>
+<polyline points="56,1353 1024,1353" fill="none" stroke="#CEDCD4" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="1371" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="400" fill="#5D726A">日常 Agent 使用总结  /  流程与案例示意</text>
+<rect x="56" y="290" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="313" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">共同基线：约定空结果如何返回</text>
+<text x="86" y="373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">两侧开发最初遵循同一份约定</text>
+<polyline points="540,427 540,466 295,466 295,505" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="295,505 286.1143171081788,490.5070831249884 303.8856828918212,490.5070831249884" fill="#227461"/>
+<polyline points="540,466 785,466 785,505" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="785,505 776.1143171081787,490.5070831249884 793.8856828918211,490.5070831249884" fill="#227461"/>
+<rect x="56" y="515" width="464" height="230" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="542" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="700" fill="#183B36">分支 A：修改接口</text>
+<text x="86" y="615" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="400" fill="#183B36">调整空结果约定</text>
+<text x="86" y="675" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">改动在接口文件</text>
+<rect x="560" y="515" width="464" height="230" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="590" y="542" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="700" fill="#183B36">分支 B：新增调用</text>
+<text x="590" y="615" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="400" fill="#183B36">仍然依赖旧约定</text>
+<text x="590" y="675" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">改动在调用方文件</text>
+<polyline points="295,752 295,795 540,795 540,830" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,830 531.1143171081787,815.5070831249884 548.8856828918211,815.5070831249884" fill="#227461"/>
+<polyline points="785,752 785,795 540,795" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,795 554.4929168750116,786.1143171081787 554.4929168750116,803.8856828918211" fill="#227461"/>
+<rect x="56" y="840" width="968" height="132" rx="20" fill="#FFF1DC" stroke="none" stroke-width="2"/>
+<text x="86" y="863" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">Git 自动合并成功</text>
+<text x="86" y="923" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">运行风险：新调用方没有处理新约定</text>
+<polyline points="540,978 540,1015" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,1015 531.1143171081787,1000.5070831249884 548.8856828918211,1000.5070831249884" fill="#227461"/>
+<rect x="56" y="1025" width="968" height="275" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="1053" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">合并报告要回答</text>
+<text x="86" y="1120" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">冲突点 → 两侧意图 → 处理方式</text>
+<text x="86" y="1180" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">受影响调用方 → 对接开发 → 待确认项</text>
+<text x="86" y="1240" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#227461">针对验证：空结果路径 + 相关业务回归</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1570" viewBox="0 0 1080 1570">
+<rect width="1080" height="1570" fill="#F5F7F4"/>
+<rect x="56" y="50" width="158" height="50" rx="12" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="79" y="54" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">实战 01</text>
+<text x="56" y="125" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" fill="#183B36">把完整需求交给 Agent 开发</text>
+<text x="56" y="212" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">需求理解 → 项目实现 → 构建测试 → 验收</text>
+<polyline points="56,1493 1024,1493" fill="none" stroke="#CEDCD4" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="1511" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="400" fill="#5D726A">日常 Agent 使用总结  /  流程与案例示意</text>
+<rect x="56" y="290" width="968" height="132" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="313" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">01  理解需求，明确验收要求</text>
+<text x="86" y="373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">入口 · 操作 · 业务规则 · 预期结果</text>
+<polyline points="540,425 540,450" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,450 531.1143171081787,435.5070831249884 548.8856828918211,435.5070831249884" fill="#227461"/>
+<rect x="56" y="455" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="478" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">02  解读现有项目，梳理改动范围</text>
+<text x="86" y="538" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">相关模块 · 调用关系 · 可复用能力</text>
+<polyline points="540,590 540,615" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,615 531.1143171081787,600.5070831249884 548.8856828918211,600.5070831249884" fill="#227461"/>
+<rect x="56" y="620" width="968" height="330" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="645" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">03  按项目规范完成关联实现</text>
+<rect x="86" y="718" width="439" height="205" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="110" y="740" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="700" fill="#183B36">业务与数据</text>
+<text x="110" y="805" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#183B36">业务判断 / 数据更新</text>
+<text x="110" y="865" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#183B36">状态变化 / 异常处理</text>
+<rect x="555" y="718" width="439" height="205" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="579" y="740" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="700" fill="#183B36">UI 与交互</text>
+<text x="579" y="805" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="400" fill="#183B36">MasterGo → XML + Java</text>
+<text x="579" y="865" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#183B36">项目组件 / 操作反馈</text>
+<polyline points="540,955 540,990" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,990 531.1143171081787,975.5070831249884 548.8856828918211,975.5070831249884" fill="#227461"/>
+<rect x="56" y="1000" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="1023" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">04  构建安装，执行自动化测试</text>
+<text x="86" y="1083" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">完整业务路径 + 异常边界 + 相关回归</text>
+<polyline points="540,1137 540,1170" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,1170 531.1143171081787,1155.5070831249884 548.8856828918211,1155.5070831249884" fill="#227461"/>
+<rect x="56" y="1180" width="968" height="132" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="1203" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">05  对照需求验收并整理交付</text>
+<text x="86" y="1263" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">功能结果 · 界面状态 · 改动与测试记录</text>
+<rect x="56" y="1360" width="968" height="90" rx="20" fill="#FFF1DC" stroke="none" stroke-width="2"/>
+<text x="86" y="1387" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="400" fill="#A64E3D">发现问题 → 带日志与改动继续修正</text>
+</svg>

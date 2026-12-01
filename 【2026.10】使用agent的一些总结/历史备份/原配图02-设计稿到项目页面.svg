@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1510" viewBox="0 0 1080 1510">
+<rect width="1080" height="1510" fill="#F5F7F4"/>
+<rect x="56" y="50" width="158" height="50" rx="12" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="79" y="54" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">实战 02</text>
+<text x="56" y="125" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" fill="#183B36">设计稿，怎么接进现有项目</text>
+<text x="56" y="212" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">MasterGo 的视觉要求 + 项目的实现规范</text>
+<polyline points="56,1433 1024,1433" fill="none" stroke="#CEDCD4" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="1451" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="400" fill="#5D726A">日常 Agent 使用总结  /  流程与案例示意</text>
+<rect x="56" y="290" width="514" height="515" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="87" y="316" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="700" fill="#183B36">设计稿提供视觉要求</text>
+<rect x="176" y="385" width="274" height="366" rx="27" fill="#F8FAF8" stroke="#CBDAD2" stroke-width="2"/>
+<text x="205" y="421" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700" fill="#183B36">页面标题</text>
+<rect x="199" y="482" width="227" height="42" rx="7" fill="#E3EAE4" stroke="none" stroke-width="2"/>
+<rect x="199" y="551" width="227" height="42" rx="7" fill="#E3EAE4" stroke="none" stroke-width="2"/>
+<rect x="199" y="646" width="227" height="64" rx="13" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="244" y="663" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="400" fill="#FFFFFF">确认</text>
+<rect x="602" y="290" width="422" height="515" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="632" y="316" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#183B36">项目规范</text>
+<text x="632" y="411" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#183B36">现有标题栏</text>
+<text x="632" y="481" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#183B36">统一按钮组件</text>
+<text x="632" y="551" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#183B36">颜色 / 字号资源</text>
+<text x="632" y="621" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#183B36">间距 / 命名约定</text>
+<text x="632" y="691" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#183B36">同类页面实现</text>
+<polyline points="313,812 313,860 540,860 540,900" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,900 531.1143171081787,885.5070831249884 548.8856828918211,885.5070831249884" fill="#227461"/>
+<polyline points="813,812 813,860 540,860" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,860 554.4929168750116,851.1143171081787 554.4929168750116,868.8856828918211" fill="#227461"/>
+<rect x="56" y="910" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="933" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">按现有组件生成 XML + Java</text>
+<text x="86" y="993" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">布局、资源、事件和状态一起实现</text>
+<polyline points="540,1047 540,1080" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,1080 531.1143171081787,1065.5070831249884 548.8856828918211,1065.5070831249884" fill="#227461"/>
+<rect x="56" y="1090" width="968" height="285" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="1118" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">到运行状态里验收</text>
+<text x="86" y="1192" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">视觉：间距、对齐、截断</text>
+<text x="86" y="1251" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">状态：加载、空数据、失败、长文案</text>
+<text x="86" y="1310" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#183B36">代码：组件复用、资源与事件处理</text>
+</svg>

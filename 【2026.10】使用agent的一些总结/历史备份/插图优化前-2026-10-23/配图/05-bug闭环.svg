@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1870" viewBox="0 0 1080 1870">
+<rect width="1080" height="1870" fill="#F5F7F4"/>
+<rect x="56" y="50" width="158" height="50" rx="12" fill="#227461" stroke="none" stroke-width="2"/>
+<text x="79" y="54" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">实战 05</text>
+<text x="56" y="125" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" fill="#183B36">一个问题单，怎么走到释放</text>
+<text x="56" y="212" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#5D726A">对齐问题版本，再结合 CodeGraph 分析</text>
+<polyline points="56,1793 1024,1793" fill="none" stroke="#CEDCD4" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="1811" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="400" fill="#5D726A">日常 Agent 使用总结  /  流程与案例示意</text>
+<rect x="56" y="290" width="968" height="132" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="313" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">01  读问题单，确认现场</text>
+<text x="86" y="373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">现象 · 安装包版本 · 日志 · 复现步骤</text>
+<polyline points="540,425 540,450" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,450 531.1143171081787,435.5070831249884 548.8856828918211,435.5070831249884" fill="#227461"/>
+<rect x="56" y="455" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="478" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">02  锁定项目分支与 Git 提交</text>
+<text x="86" y="538" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">源码与 CodeGraph 索引对应同一版本</text>
+<polyline points="540,590 540,615" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,615 531.1143171081787,600.5070831249884 548.8856828918211,600.5070831249884" fill="#227461"/>
+<rect x="56" y="620" width="968" height="132" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="643" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">03  查历史，选择排查入口</text>
+<text x="86" y="703" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">卡顿 / 显示 / 性能 / 稳定性</text>
+<polyline points="540,755 540,780" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,780 531.1143171081787,765.5070831249884 548.8856828918211,765.5070831249884" fill="#227461"/>
+<rect x="56" y="785" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="808" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">04  用 CodeGraph 追踪关系</text>
+<text x="86" y="868" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">调用 / 引用 / 依赖 + 日志 / trace</text>
+<polyline points="540,920 540,945" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,945 531.1143171081787,930.5070831249884 548.8856828918211,930.5070831249884" fill="#227461"/>
+<rect x="56" y="950" width="968" height="132" rx="20" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="86" y="973" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">05  确认原因，修改代码</text>
+<text x="86" y="1033" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">根因依据 · 修改范围 · 受影响调用方</text>
+<polyline points="540,1085 540,1110" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,1110 531.1143171081787,1095.5070831249884 548.8856828918211,1095.5070831249884" fill="#227461"/>
+<rect x="56" y="1115" width="968" height="132" rx="20" fill="#E8EFF7" stroke="none" stroke-width="2"/>
+<text x="86" y="1138" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">06  构建安装，执行验证</text>
+<text x="86" y="1198" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">原复现场景 + 受影响功能回归</text>
+<polyline points="540,1250 540,1278" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="540,1278 531.1143171081787,1263.5070831249884 548.8856828918211,1263.5070831249884" fill="#227461"/>
+<rect x="56" y="1285" width="454" height="145" rx="20" fill="#FFF1DC" stroke="none" stroke-width="2"/>
+<text x="86" y="1312" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="700" fill="#183B36">失败：带证据回查</text>
+<text x="86" y="1373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="33" font-weight="400" fill="#5D726A">日志 + 截图 + 修改</text>
+<rect x="550" y="1285" width="474" height="145" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="580" y="1312" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="700" fill="#183B36">通过：核对验收项</text>
+<text x="580" y="1373" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="33" font-weight="400" fill="#5D726A">版本、场景、结果齐全</text>
+<polyline points="64,1285 30,1285 30,849 56,849" fill="none" stroke="#A64E3D" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="56,849 41.507083124988405,857.8856828918213 41.507083124988405,840.1143171081787" fill="#A64E3D"/>
+<polyline points="785,1435 785,1475" fill="none" stroke="#227461" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="785,1475 776.1143171081787,1460.5070831249884 793.8856828918211,1460.5070831249884" fill="#227461"/>
+<rect x="56" y="1480" width="968" height="132" rx="20" fill="#E6F0E9" stroke="none" stroke-width="2"/>
+<text x="86" y="1503" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="700" fill="#183B36">07  归档结果，推进问题单释放</text>
+<text x="86" y="1563" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#5D726A">提交 + 安装包 + 测试记录 + 证据</text>
+<rect x="56" y="1650" width="968" height="100" rx="20" fill="#FFF1DC" stroke="none" stroke-width="2"/>
+<text x="86" y="1681" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="700" fill="#A64E3D">未执行 / 缺证据 → 补齐后再判断</text>
+</svg>

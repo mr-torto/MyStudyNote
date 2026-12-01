@@ -1,0 +1,781 @@
+[
+  {
+    "name": "01-完整需求开发",
+    "width": 1080,
+    "height": 1260,
+    "texts": [
+      {
+        "text": "01",
+        "left": 88.75,
+        "top": 59,
+        "width": 36.5,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "完整需求开发",
+        "left": 175,
+        "top": 59,
+        "width": 204.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "一个需求，落到整个项目",
+        "left": 64,
+        "top": 140,
+        "width": 649.0,
+        "height": 59,
+        "font_size": 59
+      },
+      {
+        "text": "业务、数据、UI 和交互一起实现",
+        "left": 64,
+        "top": 223,
+        "width": 545.5,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "一个完整需求",
+        "left": 100,
+        "top": 348,
+        "width": 312.0,
+        "height": 52,
+        "font_size": 52
+      },
+      {
+        "text": "需求说明 + 设计稿 + 验收要求",
+        "left": 100,
+        "top": 417,
+        "width": 518.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "项目实现",
+        "left": 96,
+        "top": 558,
+        "width": 152.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "业务逻辑",
+        "left": 111,
+        "top": 640,
+        "width": 192.0,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "条件判断 / 状态流转",
+        "left": 111,
+        "top": 709,
+        "width": 311.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "数据处理",
+        "left": 579,
+        "top": 640,
+        "width": 192.0,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "读取 / 更新 / 保存",
+        "left": 579,
+        "top": 709,
+        "width": 282.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "页面实现",
+        "left": 111,
+        "top": 811,
+        "width": 192.0,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "MasterGo → XML/Java",
+        "left": 111,
+        "top": 880,
+        "width": 390.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "交互反馈",
+        "left": 579,
+        "top": 811,
+        "width": 192.0,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "操作 / 加载 / 异常",
+        "left": 579,
+        "top": 880,
+        "width": 282.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "构建 · 测试 · 需求验收",
+        "left": 176,
+        "top": 1077,
+        "width": 518.0,
+        "height": 47,
+        "font_size": 47
+      },
+      {
+        "text": "按项目规范实现，按完整需求验收。",
+        "left": 64,
+        "top": 1200,
+        "width": 576.0,
+        "height": 36,
+        "font_size": 36
+      }
+    ]
+  },
+  {
+    "name": "02-分支合并影响面",
+    "width": 1080,
+    "height": 1290,
+    "texts": [
+      {
+        "text": "02",
+        "left": 86.0,
+        "top": 59,
+        "width": 42.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "大规模分支合并",
+        "left": 175,
+        "top": 59,
+        "width": 238.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "合并之后，行为还要对得上",
+        "left": 64,
+        "top": 140,
+        "width": 708.0,
+        "height": 59,
+        "font_size": 59
+      },
+      {
+        "text": "两个分支分别成立，组合后仍要验证",
+        "left": 64,
+        "top": 223,
+        "width": 608.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "共同基线",
+        "left": 452.0,
+        "top": 324,
+        "width": 176.0,
+        "height": 44,
+        "font_size": 44
+      },
+      {
+        "text": "分支 A",
+        "left": 95,
+        "top": 522,
+        "width": 143.5,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "改变空结果约定",
+        "left": 95,
+        "top": 592,
+        "width": 294.0,
+        "height": 42,
+        "font_size": 42
+      },
+      {
+        "text": "接口文件发生变化",
+        "left": 95,
+        "top": 650,
+        "width": 272.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "分支 B",
+        "left": 595,
+        "top": 522,
+        "width": 135.5,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "新增调用方",
+        "left": 595,
+        "top": 592,
+        "width": 210.0,
+        "height": 42,
+        "font_size": 42
+      },
+      {
+        "text": "仍然沿用旧约定",
+        "left": 595,
+        "top": 650,
+        "width": 238.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "Git 合并成功",
+        "left": 387.0,
+        "top": 840,
+        "width": 306.0,
+        "height": 54,
+        "font_size": 54
+      },
+      {
+        "text": "行为约定仍可能不一致",
+        "left": 340.0,
+        "top": 916,
+        "width": 400.0,
+        "height": 40,
+        "font_size": 40
+      },
+      {
+        "text": "!",
+        "left": 109.75,
+        "top": 1080,
+        "width": 8.5,
+        "height": 29,
+        "font_size": 29
+      },
+      {
+        "text": "检查空结果路径",
+        "left": 176,
+        "top": 1065,
+        "width": 329.0,
+        "height": 47,
+        "font_size": 47
+      },
+      {
+        "text": "核对调用方 + 针对性回归",
+        "left": 176,
+        "top": 1136,
+        "width": 453.0,
+        "height": 40,
+        "font_size": 40
+      },
+      {
+        "text": "示意 / 修改不同文件，也可能组合出问题。",
+        "left": 64,
+        "top": 1230,
+        "width": 689.0,
+        "height": 36,
+        "font_size": 36
+      }
+    ]
+  },
+  {
+    "name": "03-测试如何判定",
+    "width": 1080,
+    "height": 1150,
+    "texts": [
+      {
+        "text": "03",
+        "left": 86.0,
+        "top": 59,
+        "width": 42.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "自动化测试",
+        "left": 175,
+        "top": 59,
+        "width": 170.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "预期和实际，要分开核对",
+        "left": 64,
+        "top": 140,
+        "width": 649.0,
+        "height": 59,
+        "font_size": 59
+      },
+      {
+        "text": "129 对 139，差异要被测试发现",
+        "left": 64,
+        "top": 223,
+        "width": 555.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "独立预期",
+        "left": 96,
+        "top": 360,
+        "width": 192.0,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "需求 / 测试数据",
+        "left": 96,
+        "top": 430,
+        "width": 264.5,
+        "height": 37,
+        "font_size": 37
+      },
+      {
+        "text": "¥129",
+        "left": 155.5,
+        "top": 613,
+        "width": 269.0,
+        "height": 116,
+        "font_size": 116
+      },
+      {
+        "text": "实际页面",
+        "left": 596,
+        "top": 360,
+        "width": 192.0,
+        "height": 48,
+        "font_size": 48
+      },
+      {
+        "text": "运行后的显示",
+        "left": 596,
+        "top": 430,
+        "width": 222.0,
+        "height": 37,
+        "font_size": 37
+      },
+      {
+        "text": "金额",
+        "left": 754.0,
+        "top": 556,
+        "width": 72.0,
+        "height": 36,
+        "font_size": 36
+      },
+      {
+        "text": "¥139",
+        "left": 665.25,
+        "top": 619,
+        "width": 249.5,
+        "height": 108,
+        "font_size": 108
+      },
+      {
+        "text": "≠",
+        "left": 509.5,
+        "top": 628,
+        "width": 61.0,
+        "height": 61,
+        "font_size": 61
+      },
+      {
+        "text": "判定失败",
+        "left": 188,
+        "top": 886,
+        "width": 224.0,
+        "height": 56,
+        "font_size": 56
+      },
+      {
+        "text": "页面错误值，不能当作预期值",
+        "left": 188,
+        "top": 970,
+        "width": 520.0,
+        "height": 40,
+        "font_size": 40
+      },
+      {
+        "text": "金额示意 / 版本不一致时，先补证据。",
+        "left": 64,
+        "top": 1090,
+        "width": 617.0,
+        "height": 36,
+        "font_size": 36
+      }
+    ]
+  },
+  {
+    "name": "04-性能劣化分析",
+    "width": 1080,
+    "height": 1360,
+    "texts": [
+      {
+        "text": "04",
+        "left": 85.25,
+        "top": 59,
+        "width": 43.5,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "性能劣化分析",
+        "left": 175,
+        "top": 59,
+        "width": 204.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "性能变差，先圈出慢在哪里",
+        "left": 64,
+        "top": 140,
+        "width": 708.0,
+        "height": 59,
+        "font_size": 59
+      },
+      {
+        "text": "先对齐条件，再追查执行与等待",
+        "left": 64,
+        "top": 223,
+        "width": 532.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "同设备 · 同场景 · 同统计口径",
+        "left": 246.5,
+        "top": 347,
+        "width": 587.0,
+        "height": 41,
+        "font_size": 41
+      },
+      {
+        "text": "轨迹示意，非实测数据",
+        "left": 64,
+        "top": 449,
+        "width": 330.0,
+        "height": 33,
+        "font_size": 33
+      },
+      {
+        "text": "时间",
+        "left": 934.0,
+        "top": 439,
+        "width": 68.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "基线",
+        "left": 64,
+        "top": 537,
+        "width": 90.0,
+        "height": 45,
+        "font_size": 45
+      },
+      {
+        "text": "待测",
+        "left": 64,
+        "top": 695,
+        "width": 90.0,
+        "height": 45,
+        "font_size": 45
+      },
+      {
+        "text": "执行",
+        "left": 285.5,
+        "top": 544,
+        "width": 86.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "等待",
+        "left": 471.5,
+        "top": 544,
+        "width": 86.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "后续",
+        "left": 651.0,
+        "top": 544,
+        "width": 86.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "执行",
+        "left": 285.5,
+        "top": 701,
+        "width": 86.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "等待",
+        "left": 579.5,
+        "top": 701,
+        "width": 86.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "后续",
+        "left": 867.0,
+        "top": 701,
+        "width": 86.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "等待段变长",
+        "left": 512.0,
+        "top": 842,
+        "width": 220.0,
+        "height": 44,
+        "font_size": 44
+      },
+      {
+        "text": "Perfetto-Skills",
+        "left": 100,
+        "top": 990,
+        "width": 429.0,
+        "height": 58,
+        "font_size": 58
+      },
+      {
+        "text": "查询进程 / 线程 / 时间窗口",
+        "left": 100,
+        "top": 1066,
+        "width": 529.0,
+        "height": 43,
+        "font_size": 43
+      },
+      {
+        "text": "查询证据",
+        "left": 150.0,
+        "top": 1165,
+        "width": 148.0,
+        "height": 37,
+        "font_size": 37
+      },
+      {
+        "text": "原因假设",
+        "left": 450.0,
+        "top": 1165,
+        "width": 148.0,
+        "height": 37,
+        "font_size": 37
+      },
+      {
+        "text": "继续验证",
+        "left": 750.0,
+        "top": 1165,
+        "width": 148.0,
+        "height": 37,
+        "font_size": 37
+      },
+      {
+        "text": "沿着等待关系追查，再用相同条件复测。",
+        "left": 64,
+        "top": 1295,
+        "width": 648.0,
+        "height": 36,
+        "font_size": 36
+      }
+    ]
+  },
+  {
+    "name": "05-bug闭环",
+    "width": 1080,
+    "height": 1500,
+    "texts": [
+      {
+        "text": "05",
+        "left": 86.0,
+        "top": 59,
+        "width": 42.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "问题单自动闭环",
+        "left": 175,
+        "top": 59,
+        "width": 238.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "问题单，从现场走到释放",
+        "left": 64,
+        "top": 140,
+        "width": 649.0,
+        "height": 59,
+        "font_size": 59
+      },
+      {
+        "text": "失败回查，验收通过后再释放",
+        "left": 64,
+        "top": 223,
+        "width": 494.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "先锁定同一版本",
+        "left": 100,
+        "top": 352,
+        "width": 322.0,
+        "height": 46,
+        "font_size": 46
+      },
+      {
+        "text": "项目分支 + Git 提交 + CodeGraph",
+        "left": 100,
+        "top": 419,
+        "width": 639.5,
+        "height": 40,
+        "font_size": 40
+      },
+      {
+        "text": "图谱提供线索，日志 / trace 核对运行事实",
+        "left": 64,
+        "top": 510,
+        "width": 723.5,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "分析",
+        "left": 185,
+        "top": 662,
+        "width": 108.0,
+        "height": 54,
+        "font_size": 54
+      },
+      {
+        "text": "历史聚类 + 现场证据",
+        "left": 96,
+        "top": 749,
+        "width": 317.5,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "修改",
+        "left": 737,
+        "top": 662,
+        "width": 108.0,
+        "height": 54,
+        "font_size": 54
+      },
+      {
+        "text": "代码修复 / 影响范围",
+        "left": 642,
+        "top": 749,
+        "width": 311.0,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "定位",
+        "left": 505.0,
+        "top": 653,
+        "width": 70.0,
+        "height": 35,
+        "font_size": 35
+      },
+      {
+        "text": "复验",
+        "left": 869,
+        "top": 845,
+        "width": 74.0,
+        "height": 37,
+        "font_size": 37
+      },
+      {
+        "text": "验证",
+        "left": 737,
+        "top": 947,
+        "width": 108.0,
+        "height": 54,
+        "font_size": 54
+      },
+      {
+        "text": "原问题 + 相关回归",
+        "left": 642,
+        "top": 1034,
+        "width": 283.5,
+        "height": 34,
+        "font_size": 34
+      },
+      {
+        "text": "失败回查",
+        "left": 319.0,
+        "top": 950,
+        "width": 168.0,
+        "height": 42,
+        "font_size": 42
+      },
+      {
+        "text": "未执行 / 缺证据",
+        "left": 142.25,
+        "top": 1106,
+        "width": 249.5,
+        "height": 35,
+        "font_size": 35
+      },
+      {
+        "text": "补齐后再判断",
+        "left": 162.0,
+        "top": 1163,
+        "width": 210.0,
+        "height": 35,
+        "font_size": 35
+      },
+      {
+        "text": "验收通过",
+        "left": 714.0,
+        "top": 1221,
+        "width": 152.0,
+        "height": 38,
+        "font_size": 38
+      },
+      {
+        "text": "证据归档，推进问题单释放",
+        "left": 185,
+        "top": 1318,
+        "width": 564.0,
+        "height": 47,
+        "font_size": 47
+      },
+      {
+        "text": "提交 · 安装包 · 测试记录",
+        "left": 185,
+        "top": 1381,
+        "width": 394.0,
+        "height": 32,
+        "font_size": 32
+      },
+      {
+        "text": "版本、场景与验收项，需要一起核对。",
+        "left": 64,
+        "top": 1442,
+        "width": 612.0,
+        "height": 36,
+        "font_size": 36
+      }
+    ]
+  }
+]

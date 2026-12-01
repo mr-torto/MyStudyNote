@@ -1,0 +1,7 @@
+{
+  "binary_sha256": "efdca308fbae927cd5c6a5e5a1cd9ceb11761d8e1d18615226499ff100289389",
+  "issues": [],
+  "platform": "mac-arm64",
+  "status": "verified",
+  "version": "Perfetto v58.3-99234d73f (99234d73fe356bf7edf6b2cb7afcf2a9eefc5368)\nTrace Processor RPC API version: 14"
+}

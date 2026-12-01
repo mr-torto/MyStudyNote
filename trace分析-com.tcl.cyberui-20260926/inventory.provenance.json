@@ -1,0 +1,45 @@
+{
+  "evidence_id": "inventory",
+  "trace": {
+    "source": "/Users/yiyanggui/Downloads/trace.pftrace",
+    "source_sha256": "3ecb5df5ba203ebc53b7eb5908a03821d733522cc5fc4572f7a07a73f72c055e",
+    "derived": "/Users/yiyanggui/Documents/\u6587\u7a3f - \u4f0a\u626c\u8d35\u7684MacBook Pro/\u6587\u7ae0/trace\u5206\u6790-com.tcl.cyberui-20260926/trace.sanitized.pftrace",
+    "derived_sha256": "dfe265fa93c811259d50baac21f3abf4fcc4924b60cc6aca2f9ed75ebaec5b93",
+    "source_size": 117213412,
+    "derived_size": 117213386,
+    "changed_packets": 1,
+    "removed": [
+      {
+        "event": "cpu_idle",
+        "packet_offset": 4758746,
+        "event_offset": 4788317,
+        "ts_ns": 55488211756,
+        "payload": [
+          {
+            "1": 0,
+            "2": 330665
+          }
+        ],
+        "raw_hex": "129480800008acd6ebdace0110006a86808000080010a99714"
+      }
+    ],
+    "limitations": [
+      "One invalid cpu_idle event removed; CPU idle-state completeness at this timestamp is unavailable. Other malformed event payloads may exist; parsing success is not complete trace integrity proof."
+    ],
+    "timestamps_changed": false
+  },
+  "sql_path": "/Users/yiyanggui/Documents/\u6587\u7a3f - \u4f0a\u626c\u8d35\u7684MacBook Pro/\u6587\u7ae0/trace\u5206\u6790-com.tcl.cyberui-20260926/inventory.sql",
+  "sql_sha256": "fc028125766781269491406c5560b435f4d63060b816fc03117e7450aa8a795d",
+  "processor": {
+    "binary_sha256": "efdca308fbae927cd5c6a5e5a1cd9ceb11761d8e1d18615226499ff100289389",
+    "issues": [],
+    "platform": "mac-arm64",
+    "status": "verified",
+    "version": "Perfetto v58.3-99234d73f (99234d73fe356bf7edf6b2cb7afcf2a9eefc5368)\nTrace Processor RPC API version: 14"
+  },
+  "execution_utc": "2026-09-26T11:15:30.589801+00:00",
+  "row_count": 184,
+  "parameters": {},
+  "result_path": "/Users/yiyanggui/Documents/\u6587\u7a3f - \u4f0a\u626c\u8d35\u7684MacBook Pro/\u6587\u7ae0/trace\u5206\u6790-com.tcl.cyberui-20260926/inventory.json",
+  "truncated": false
+}

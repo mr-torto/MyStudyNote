@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1500" viewBox="0 0 1080 1500">
+<rect width="1080" height="1500" fill="#FAF9F5"/>
+<rect x="64" y="49" width="87" height="53" rx="13" fill="#11765E" stroke="none" stroke-width="2"/>
+<text x="86.00" y="59" dominant-baseline="text-before-edge" font-family="Work Sans,Arial,sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">05</text>
+<text x="175.00" y="59" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#52655F">问题单自动闭环</text>
+<text x="64.00" y="140" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="59" font-weight="700" fill="#172F2C">问题单，从现场走到释放</text>
+<text x="64.00" y="223" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#52655F">失败回查，验收通过后再释放</text>
+<polyline points="64,283 1016,283" fill="none" stroke="#D4DDD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="325" width="952" height="141" rx="22" fill="#172F2C" stroke="none" stroke-width="2"/>
+<text x="100.00" y="352" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">先锁定同一版本</text>
+<text x="100.00" y="419" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="400" fill="#DFEAE2">项目分支 + Git 提交 + CodeGraph</text>
+<text x="64.00" y="510" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="400" fill="#52655F">图谱提供线索，日志 / trace 核对运行事实</text>
+<polyline points="1016,395 1044,395 1044,574 267,574 267,620" fill="none" stroke="#11765E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="267,620 257.59162987924816,604.6545586029289 276.40837012075184,604.6545586029289" fill="#11765E"/>
+<rect x="64" y="637" width="406" height="170" rx="22" fill="#E5F0E7" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="683" r="19" fill="#FFFFFF" stroke="#11765E" stroke-width="4"/>
+<polyline points="136,697 154,715" fill="none" stroke="#11765E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185.00" y="662" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="54" font-weight="700" fill="#11765E">分析</text>
+<text x="96.00" y="749" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#172F2C">历史聚类 + 现场证据</text>
+<rect x="610" y="637" width="406" height="170" rx="22" fill="#E9EFF6" stroke="none" stroke-width="2"/>
+<polyline points="661,669 642,687 661,705" fill="none" stroke="#356494" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="685,669 704,687 685,705" fill="none" stroke="#356494" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="737.00" y="662" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="54" font-weight="700" fill="#356494">修改</text>
+<text x="642.00" y="749" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#172F2C">代码修复 / 影响范围</text>
+<polyline points="477,716 603,716" fill="none" stroke="#11765E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="603,716 587.6545586029289,725.4083701207519 587.6545586029289,706.5916298792481" fill="#11765E"/>
+<text x="505.00" y="653" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#52655F">定位</text>
+<polyline points="813,814 813,906" fill="none" stroke="#356494" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="813,906 803.5916298792481,890.6545586029289 822.4083701207519,890.6545586029289" fill="#356494"/>
+<text x="869.00" y="845" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="400" fill="#356494">复验</text>
+<rect x="610" y="922" width="406" height="170" rx="22" fill="#FAEEDB" stroke="none" stroke-width="2"/>
+<circle cx="671" cy="973" r="25" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<circle cx="671" cy="973" r="13" fill="#FFFFFF" stroke="#985417" stroke-width="4"/>
+<circle cx="671" cy="973" r="4" fill="#985417" stroke="none" stroke-width="2"/>
+<text x="737.00" y="947" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="54" font-weight="700" fill="#985417">验证</text>
+<text x="642.00" y="1034" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" fill="#172F2C">原问题 + 相关回归</text>
+<polyline points="603,1007 267,1007 267,814" fill="none" stroke="#B04137" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="267,814 276.40837012075184,829.3454413970711 257.59162987924816,829.3454413970711" fill="#B04137"/>
+<text x="319.00" y="950" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#B04137">失败回查</text>
+<polyline points="610,1048 520,1048 520,1147 477,1147" fill="none" stroke="#985417" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="477,1147 492.3454413970711,1137.591629879248 492.3454413970711,1156.408370120752" fill="#985417"/>
+<rect x="64" y="1084" width="406" height="127" rx="18" fill="#FAEEDB" stroke="none" stroke-width="2"/>
+<text x="142.25" y="1106" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#985417">未执行 / 缺证据</text>
+<text x="162.00" y="1163" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="35" font-weight="400" fill="#985417">补齐后再判断</text>
+<polyline points="813,1098 813,1189 540,1189 540,1267" fill="none" stroke="#11765E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="540,1267 530.5916298792481,1251.654558602929 549.4083701207519,1251.654558602929" fill="#11765E"/>
+<text x="714.00" y="1221" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700" fill="#11765E">验收通过</text>
+<rect x="64" y="1283" width="952" height="134" rx="22" fill="#E5F0E7" stroke="none" stroke-width="2"/>
+<circle cx="125" cy="1350" r="29" fill="#11765E" stroke="none" stroke-width="2"/>
+<polyline points="111.7,1350 122.15,1360.45 143.05,1336.7" fill="none" stroke="#FFFFFF" stroke-width="4.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185.00" y="1318" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="47" font-weight="700" fill="#11765E">证据归档，推进问题单释放</text>
+<text x="185.00" y="1381" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="400" fill="#52655F">提交 · 安装包 · 测试记录</text>
+<text x="64.00" y="1442" dominant-baseline="text-before-edge" font-family="Hiragino Sans GB,PingFang SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="400" fill="#52655F">版本、场景与验收项，需要一起核对。</text>
+</svg>

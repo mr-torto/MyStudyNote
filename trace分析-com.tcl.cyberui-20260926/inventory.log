@@ -1,0 +1,16 @@
+[707.988]     common_flags.cc:555 Trace loaded: 117.21 MB in 4.42s (26.5 MB/s)
+
+
+Trace health issues:
+
+  Import errors
+    mismatched_sched_switch_tids: 359
+    slice_max_depth_exceeded: 23309 | A slice was dropped because the slice nesting depth exceeded the max supported limit.
+    systrace_parse_failure: 3
+
+Tip: parsing took 4.4s and `query TRACE` re-parses on every call. To run many queries, load once and reuse the session:
+  trace_processor server unix --name S --daemonize /Users/yiyanggui/Documents/文稿 - 伊扬贵的MacBook Pro/文章/trace分析-com.tcl.cyberui-20260926/trace.sanitized.pftrace
+  trace_processor query --remote S "SELECT ..."
+  trace_processor server kill S
+Schema discovery and PerfettoSQL tips: `trace_processor help agent`.
+[708.269]            query.cc:193 Query execution time: 279 ms
